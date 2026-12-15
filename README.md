@@ -66,7 +66,6 @@ Before that, I spent two years shipping PHP/MySQL products for clients: dashboar
 |---|---|---|
 | 🌐 [**Personal Portfolio**](https://portfolio-livid-iota-86.vercel.app) | Fully responsive portfolio with Hero, About, Skills, Projects, Experience and Contact sections, deployed on Vercel | Next.js (App Router), Tailwind CSS, lucide-react |
 | 🛒 [**MySandhai**](https://github.com/rgokulnath24/mysandhai) | E-commerce app with category filters and a clean, responsive UI | React, Tailwind CSS |
-| 📊 [**SLA Dashboard**](https://github.com/rgokulnath24/SLA-DashBoard) | Dashboard for managing placement and student data | React |
 | 💼 [**Postify**](https://github.com/rgokulnath24/React-Projects/tree/main/Postify) | Job portal powered by the RemoteOK API | React, REST API |
 | 🍎 [**Fruit App**](https://github.com/rgokulnath24/React-Projects/tree/main/Fruits_List) | CRUD app with hooks, localStorage and SweetAlert2 | React Hooks |
 | 🏢 [**RGN IT Solutions**](https://github.com/rgokulnath24/React-Projects/tree/main/RGN-IT-Solutions) | Corporate single-page website | React, Tailwind CSS |
