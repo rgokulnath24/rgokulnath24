@@ -19,7 +19,6 @@ I'm a web developer with **3+ years of experience** across PHP/MySQL and modern 
 
 Before that, I spent two years shipping PHP/MySQL products for clients: dashboards, hostel management and inventory systems. That backend grounding shapes how I build frontends today. I think about data flow, performance and usability together.
 
-- 🌐 Explore my work at **[my portfolio](https://portfolio-livid-iota-86.vercel.app)**, built with Next.js and Tailwind CSS
 - 🔭 Deepening my skills in **Next.js, React patterns and frontend architecture**
 - 🌱 Exploring the **MERN stack** through side projects
 - ⚡ Interested in **performance, accessibility and scalable component design**
@@ -99,6 +98,6 @@ Before that, I spent two years shipping PHP/MySQL products for clients: dashboar
 
 ## 📬 Let's Connect
 
-I enjoy talking about frontend development, React and Next.js, and web performance. Feel free to reach out on [LinkedIn](https://www.linkedin.com/in/gokulnath-webdev/) or take a look at my [portfolio](https://portfolio-livid-iota-86.vercel.app).
+I enjoy talking about frontend development, React and Next.js, and web performance. Feel free to reach out on [LinkedIn](https://www.linkedin.com/in/gokulnath-webdev/).
 
 <p align="center">⭐ Thanks for stopping by!</p>
